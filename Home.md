@@ -6,4 +6,6 @@ ghcr.io/kubernetes-client/java/crd-model-gen:v1.0.4
 
 client-java 12.0.2
 
+https://github.com/kubernetes-sigs/kind/issues/2315
+
 
