@@ -8,4 +8,6 @@ client-java 12.0.2
 
 https://github.com/kubernetes-sigs/kind/issues/2315
 
+https://kind.sigs.k8s.io/docs/user/known-issues/#failure-to-create-cluster-with-cgroups-v2
+
 
